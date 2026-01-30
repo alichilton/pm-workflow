@@ -1,6 +1,6 @@
 # Release Announcement Skill
 
-Automatically generate internal release announcements for Product Set Up features following Raven Pod's established format and tone.
+Automatically generate internal release announcements for Product Set Up features following Grapefruit Division's established format and tone.
 
 ## Quick Start
 
@@ -39,10 +39,11 @@ release-announcement-skill/
 - **Partner Communication**: External-facing summary
 
 ### Follows Established Patterns:
-- Raven Pod's tone and style
+- Grapefruit Division's tone and style
 - Specific examples with dollar amounts
 - Emphasis on efficiency gains and business value
-- Team celebration ("@raven-pod ++")
+- Team celebration (automatically uses your pod from profile)
+- Works for any Grapefruit pod: Raven, Phoenix, Kiwi, Dolphin, Mango
 
 ### Integrates with Notion:
 - Fetches product briefs automatically
@@ -119,12 +120,24 @@ See `templates/release-announcement-template.md` for the complete format.
 - Organized by date with Notion links
 - Patterns categorized by feature type (high-impact, foundation, UI migrations)
 
+## Pod Detection
+
+The skill automatically detects your pod from your user profile (set via `/onboard`). If your pod isn't set or the skill needs clarification, it will ask which pod to credit in the announcement.
+
+**Supported Pods:**
+- Raven (Product Set Up)
+- Phoenix (CDF)
+- Kiwi (Forms & Claims)
+- Dolphin (Core Platform)
+- Mango (Form Builder)
+
 ## Integration
 
 Works with:
 - **Notion MCP**: Fetches briefs and previous announcements
 - **Product Brief Skill**: Can reference approved briefs
 - **Release Announcement Template**: Notion database template
+- **User Profile**: Auto-detects pod from `/onboard` profile
 
 ## Contributing
 

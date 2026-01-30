@@ -92,3 +92,7 @@ Non-technical users can now:
 - [Use case 3]
 
 @[pod-name] ++
+
+---
+
+**Note:** Replace `[pod-name]` with the actual pod (e.g., @raven-pod, @phoenix-pod, @kiwi-pod, @dolphin-pod)

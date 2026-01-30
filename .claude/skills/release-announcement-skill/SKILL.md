@@ -1,6 +1,6 @@
 # Release Announcement Skill
 
-Generate internal release announcements for Product Set Up features following Raven Pod's established format.
+Generate internal release announcements for Product Set Up features following Grapefruit Division's established format.
 
 ## Purpose
 
@@ -45,7 +45,8 @@ Use the template structure in `templates/release-announcement-template.md`:
 - Direct and clear, focused on business value
 - Specific examples with dollar amounts or metrics
 - Emphasis on efficiency gains (e.g., "4 hours to minutes")
-- Celebrate the team's work (end with "@raven-pod ++")
+- Celebrate the team's work (end with "@[pod-name] ++")
+- Auto-detect pod from user profile or ask if unclear
 
 **Structure:**
 - Start with excitement: "The Raven Pod is excited to announce..."
