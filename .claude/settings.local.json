@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./setup.sh:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(claude mcp:*)",
+      "mcp__notion__API-query-data-source",
+      "WebFetch(domain:developers.notion.com)",
+      "mcp__notion__notion-query-data-sources",
+      "mcp__notion__notion-create-pages",
+      "mcp__notion__notion-create-database",
+      "mcp__notion__notion-fetch",
+      "mcp__notion__notion-update-page",
+      "mcp__canary__get_apptemplate_guide",
+      "mcp__canary__list_scaffolds",
+      "mcp__canary__get_scaffold_details",
+      "mcp__canary__get_component_details",
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(grep:*)",
+      "WebFetch(domain:www.notion.so)",
+      "mcp__notion__notion-search",
+      "Bash(cat:*)"
+    ]
+  }
+}
