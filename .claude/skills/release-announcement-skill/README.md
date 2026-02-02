@@ -14,6 +14,8 @@ The skill will:
 2. Analyze previous release announcements for style
 3. Generate a complete announcement following the template
 4. Update the Notion release announcement page
+5. Ask which tool page to add the announcement to (e.g., Admin Portal, Form Builder)
+6. Add a link to the announcement on that tool's documentation page
 
 ## Structure
 
@@ -137,6 +139,7 @@ Works with:
 - **Notion MCP**: Fetches briefs and previous announcements
 - **Product Brief Skill**: Can reference approved briefs
 - **Release Announcement Template**: Notion database template
+- **Grapefruit Division Tooling Pages**: Adds announcements to tool documentation (Admin Portal, Form Builder, etc.)
 - **User Profile**: Auto-detects pod from `/onboard` profile
 
 ## Contributing

@@ -61,10 +61,19 @@ Use the template structure in `templates/release-announcement-template.md`:
 - Fabricating metrics or partners
 
 ### 4. Place in Notion
+
+**Step 4a: Create Release Announcement Page**
 - Find or create the release announcement page in Notion
 - Use the template format from the Release Announcement Template database
 - Fill in all required sections
 - Leave placeholder for demo video if not yet available
+
+**Step 4b: Add to Tool Documentation**
+- Ask user which tool page in the Grapefruit Division tooling section this feature relates to
+- Tool pages are organized by pod (Dolphin, Kiwi, Phoenix, Raven, Mango)
+- Examples: Admin Portal, Form Builder, Surecraft CRM, Policy API, etc.
+- Append a link to the release announcement on that tool's documentation page
+- Format: Add under a "Release History" or "Recent Updates" section
 
 ## Template Reference
 
@@ -109,7 +118,17 @@ This skill works with the Notion MCP to:
 1. Fetch product briefs automatically
 2. Search for previous release announcements as examples
 3. Update or create release announcement pages
-4. Follow the established template structure
+4. Add release announcement links to tool documentation pages in Grapefruit Division
+5. Follow the established template structure
+
+**Grapefruit Division Tooling Structure:**
+The tooling pages are organized by pod at: https://www.notion.so/sure/Grapefruit-Division-993cc8472e744025a891b94af81959be
+
+Available tool pages include:
+- **Dolphin**: Documents Center, ROC Builder, Billing Configurator, Payment Service, Admin Portal, Webhooks, Communications, Emails
+- **Kiwi**: SureLock, Tools, Suremise, Surecraft Infrastructure, Feature Flags, Data Sharding
+- **Phoenix**: Form Builder, Surecraft CRM, Event Bus, Standardized Policy Lifecycle, Policy API, Quote Assist, Claims FNOL, Data Integrations
+- **Raven**: (Product Set Up tools - may include Admin Portal, Configuration tools)
 
 ## Notes
 
