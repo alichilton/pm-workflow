@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__shortcut__stories-search",
+      "mcp__stork__get_item_context"
+    ]
+  }
+}

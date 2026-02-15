@@ -1,0 +1,39 @@
+# Local work - keep folders, ignore contents
+briefs/*
+!briefs/.gitkeep
+
+prototypes/*
+!prototypes/.gitkeep
+
+product-marketing/*
+!product-marketing/.gitkeep
+
+# Performance reviews - sensitive data
+.claude/skills/downward-reviews-skill/
+
+# Filing-to-config skill - contains proprietary filing documents
+.claude/skills/filing-to-config-skill/
+.claude/skills/filing-to-config-skill-updated/
+
+# Strategic docs - internal planning
+docs/strategic/agentic-config/
+
+
+# Dependencies
+node_modules/
+
+# IDE/Editor
+.cursor/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# MCP/Tool configs (local)
+.mcp.json
+.opencode/
+.playwright-mcp/
+
+# User profile (personal, created by /onboard)
+.claude/user-profile.json

@@ -1,0 +1,4 @@
+# GitHub Packages registry config for Canary Design System
+# Copy this to your prototype's .npmrc and replace [GITHUB_TOKEN] with your token
+@sureapp:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=[GITHUB_TOKEN]
